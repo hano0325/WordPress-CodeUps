@@ -5667,4 +5667,153 @@ html {
 }
 
 
+/* ==========================================================================
+   Interview Section
+   ========================================================================== */
+
+.interview-layout {
+	margin-top: 4.375rem;
+	padding-bottom: 6.25rem;
+}
+
+.interview__inner {
+	margin-left: auto;
+	margin-right: auto;
+	max-width: 50rem;
+	padding: 0 0.9375rem;
+}
+
+.interview__card {
+	background-color: #fff;
+	border-radius: 0.5rem;
+	box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+	margin-top: 2.5rem;
+	padding: 2rem 1.5rem;
+}
+
+.interview__details {
+	margin: 0;
+}
+
+.interview__details-item {
+	border-bottom: 1px solid #e0e0e0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	padding: 1rem 0;
+}
+
+.interview__details-item:first-child {
+	padding-top: 0;
+}
+
+.interview__details-item:last-child {
+	border-bottom: none;
+}
+
+.interview__label {
+	color: #408F95;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+}
+
+.interview__value {
+	color: #0D2936;
+	font-size: 1rem;
+	line-height: 1.6;
+}
+
+.interview__meeting {
+	margin-top: 1.5rem;
+	text-align: center;
+}
+
+.interview__meeting-link {
+	background-color: #408F95;
+	border-radius: 0.25rem;
+	color: #fff;
+	display: inline-block;
+	font-size: 1rem;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	padding: 1rem 2.5rem;
+	text-decoration: none;
+	transition: opacity 0.3s;
+	width: 100%;
+}
+
+.interview__meeting-link:hover {
+	opacity: 0.7;
+}
+
+.interview__actions {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	margin-top: 1.5rem;
+}
+
+.interview__button {
+	border-radius: 0.25rem;
+	color: #fff;
+	display: inline-block;
+	font-size: 0.875rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	padding: 0.75rem 1.5rem;
+	text-align: center;
+	text-decoration: none;
+	transition: opacity 0.3s;
+}
+
+.interview__button:hover {
+	opacity: 0.7;
+}
+
+.interview__button--gmail {
+	background-color: #D44638;
+}
+
+.interview__button--calendar {
+	background-color: #4285F4;
+}
+
+.interview__empty {
+	color: #666;
+	margin-top: 2.5rem;
+	text-align: center;
+}
+
+@media (min-width: 768px) {
+
+.interview-layout {
+	margin-top: 5rem;
+}
+
+.interview__card {
+	padding: 2.5rem 3rem;
+}
+
+.interview__details-item {
+	flex-direction: row;
+	gap: 1.5rem;
+}
+
+.interview__label {
+	min-width: 8rem;
+	padding-top: 0.125rem;
+}
+
+.interview__meeting-link {
+	width: auto;
+}
+
+.interview__actions {
+	flex-direction: row;
+	justify-content: center;
+}
+
+}
+
 /*# sourceMappingURL=style.css.map */
